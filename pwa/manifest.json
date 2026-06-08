@@ -1,0 +1,10 @@
+{
+  "name": "Agentic AI Systems Lab",
+  "short_name": "Agentic Lab",
+  "start_url": "../index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "Guided teaching platform for agentic AI architecture, multi-agent systems, provider strategy, architecture review, mini-projects, and enterprise governance.",
+  "icons": []
+}

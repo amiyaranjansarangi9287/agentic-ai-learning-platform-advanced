@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="Agentic AI Systems Lab v0.4 - guided teaching platform for agentic architecture, provider strategy, multi-provider routing, tools, memory, evaluation, and enterprise governance." />
+  <title>Agentic AI Systems Lab v0.4</title>
+  <link rel="manifest" href="pwa/manifest.json" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="app-frame">
+    <aside class="side-rail" aria-label="Primary navigation">
+      <a class="brand-lockup" href="#" data-view="home" aria-label="Agentic AI Systems Lab home">
+        <span class="brand-mark">AG</span>
+        <span class="brand-text"><strong>Agentic AI</strong><small>Systems Lab v0.4</small></span>
+      </a>
+      <nav class="rail-nav">
+        <button class="rail-link active" data-view="home"><span>🏠</span><small>Home</small></button>
+        <button class="rail-link" data-view="learn"><span>📚</span><small>Learn</small></button>
+        <button class="rail-link" data-view="teaching"><span>🎓</span><small>Teaching</small></button>
+        <button class="rail-link" data-view="simulator"><span>🧭</span><small>Simulator</small></button>
+        <button class="rail-link" data-view="practice"><span>🧪</span><small>Practice</small></button>
+        <button class="rail-link" data-view="providers"><span>🧩</span><small>Providers</small></button>
+        <button class="rail-link" data-view="progress"><span>📈</span><small>Progress</small></button>
+        <button class="rail-link" data-view="guide"><span>❔</span><small>Guide</small></button>
+        <button class="rail-link" data-view="trainer"><span>🎤</span><small>Trainer</small></button>
+      </nav>
+      <button id="impactButton" class="impact-pill">📊 Impact</button>
+    </aside>
+
+    <div class="main-stage">
+      <header class="top-bar">
+        <div class="top-left">
+          <button id="mobileMenuButton" class="icon-button mobile-only" aria-label="Open navigation">☰</button>
+          <div>
+            <p class="eyebrow">Guided teaching platform for agentic AI and multi-agent systems</p>
+            <h1 id="pageTitle">Build mental models before building agents</h1>
+          </div>
+        </div>
+        <div class="top-tools">
+          <label class="search-box" for="globalSearch"><span>🔎</span><input id="globalSearch" type="search" placeholder="Search planner, tools, memory, MCP, evaluation..." autocomplete="off" /></label>
+          <button id="resumeButton" class="status-chip">▶ Resume</button>
+          <button id="installPwaButton" class="status-chip hidden">⬇ Install</button>
+          <button id="themeToggle" class="avatar-chip" aria-label="Toggle theme">🌙</button>
+        </div>
+      </header>
+
+      <main class="screen-stack">
+        <section id="homeScreen" class="screen active" aria-label="Home dashboard"></section>
+        <section id="learnScreen" class="screen" aria-label="Topic explorer"></section>
+        <section id="teachingScreen" class="screen" aria-label="Guided teaching lab"></section>
+        <section id="simulatorScreen" class="screen" aria-label="Guided simulator"></section>
+        <section id="practiceScreen" class="screen" aria-label="Practice activities"></section>
+        <section id="providersScreen" class="screen" aria-label="Provider and tooling strategy lab"></section>
+        <section id="progressScreen" class="screen" aria-label="Progress dashboard"></section>
+        <section id="guideScreen" class="screen" aria-label="Student guide"></section>
+        <section id="trainerScreen" class="screen" aria-label="Trainer mode"></section>
+        <section id="lessonScreen" class="screen lesson-screen" aria-label="Lesson detail"></section>
+      </main>
+    </div>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
+    <button class="rail-link active" data-view="home"><span>🏠</span><small>Home</small></button>
+    <button class="rail-link" data-view="learn"><span>📚</span><small>Learn</small></button>
+    <button class="rail-link" data-view="teaching"><span>🎓</span><small>Teach</small></button>
+    <button class="rail-link" data-view="simulator"><span>🧭</span><small>Sim</small></button>
+    <button class="rail-link" data-view="providers"><span>🧩</span><small>Tools</small></button>
+    <button class="rail-link" data-view="progress"><span>📈</span><small>Progress</small></button>
+  </nav>
+
+  <button id="helpBubble" class="help-bubble">SOS<br><strong>Help</strong></button>
+  <button id="analyticsBubble" class="analytics-bubble">📊 Analytics</button>
+
+  <section id="studentCoach" class="coach-panel hidden" role="dialog" aria-modal="true" aria-label="Student coach">
+    <div class="coach-card">
+      <div class="coach-head"><div><p class="eyebrow">Student Coach</p><h2>Use this app in 4 moves</h2></div><button id="closeCoach" class="icon-button" aria-label="Close coach">✕</button></div>
+      <div class="coach-steps">
+        <div><span>1</span><strong>Pick a path</strong><p>Start with Beginner unless agentic concepts are already familiar.</p></div>
+        <div><span>2</span><strong>Open a topic</strong><p>Read the simple model, then inspect the architecture flow.</p></div>
+        <div><span>3</span><strong>Run simulation</strong><p>Watch how a task becomes plan, tools, validation, memory, and final answer.</p></div>
+        <div><span>4</span><strong>Practice + quiz</strong><p>Apply the concept to a scenario before marking the topic complete.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="slideOverlay" class="slide-overlay hidden" role="dialog" aria-modal="true" aria-label="Focused lesson player"></section>
+  <section id="impactOverlay" class="impact-overlay hidden" role="dialog" aria-modal="true" aria-label="Impact view"></section>
+
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
